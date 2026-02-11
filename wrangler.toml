@@ -1,0 +1,22 @@
+name = "cf-ai-travel-planner"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[[durable_objects.bindings]]
+name = "TRAVEL_SESSION"
+class_name = "TravelSession"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["TravelSession"]
+
+[ai]
+binding = "AI"
+
+[vars]
+ENVIRONMENT = "production"
+
+# Static assets (frontend)
+[assets]
+directory = "./public"

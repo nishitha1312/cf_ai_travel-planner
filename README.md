@@ -2,7 +2,6 @@
 
 > An AI-powered travel planning assistant built entirely on Cloudflare's edge platform.
 
-**Live Demo:** `https://cf-ai-travel-planner.<your-subdomain>.workers.dev`
 
 ---
 
@@ -51,7 +50,7 @@ Cloudflare Workers (src/index.js)     ← Edge routing, session management
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/cf_ai_travel-planner.git
+git clone https://github.com/nishitha1312/cf_ai_travel-planner.git
 cd cf_ai_travel-planner
 npm install
 ```
